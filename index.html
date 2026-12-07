@@ -399,7 +399,7 @@
       transition: opacity 0.2s;
     }
     .gallery-solo:hover img { opacity: 0.88; }
-    .gallery-solo:last-child img { height: 300px; }
+    .gallery-solo:last-child img { height: 310px; }
     .gallery-solo-caption {
       padding: 0.5rem 0.7rem 0.6rem;
       font-size: 0.75rem;
@@ -673,6 +673,10 @@
       .hero-stats { gap: 1rem 1.5rem; width: 100%; }
     }
     @media (max-width: 380px) { .hero-stats { grid-template-columns: 1fr; } }
+      .hero-cta { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 1.8rem; }
+    .hero-btn { font-size: 0.8rem; padding: 0.5rem 1.1rem; border: 1px solid var(--accent); border-radius: 2px; color: var(--white); background: rgba(13,27,42,0.6); letter-spacing: 0.04em; }
+    .hero-btn.primary { background: var(--accent); color: var(--navy); font-weight: 600; }
+    .hero-btn:hover { text-decoration: none; opacity: 0.88; }
   </style>
 </head>
 <body>
@@ -707,6 +711,10 @@
         Morgan and Marcia Gordon at Michigan State University's Grand Rapids Research Center,
         including a research appointment in their lab.
       </p>
+      <div class="hero-cta">
+        <a class="hero-btn primary" href="joshua_keene_cv.pdf" target="_blank">Download CV</a>
+        <a class="hero-btn" href="#contact">Contact</a>
+      </div>
       <div class="hero-stats">
         <div class="stat-item">
           <div class="stat-number">2.8×</div>
@@ -772,7 +780,7 @@
         </a>
         <a class="figure-link" href="figures/ps19_pamps_correlation_matrix_heatmap.png" target="_blank">
           <figure class="study-figure">
-            <img class="matte" src="figures/ps19_pamps_correlation_matrix_heatmap.png" alt="Spearman correlation matrix p-tau glial markers and behavioral measures PS19 PAMPs group hippocampus" />
+            <img loading="lazy" class="matte" src="figures/ps19_pamps_correlation_matrix_heatmap.png" alt="Spearman correlation matrix p-tau glial markers and behavioral measures PS19 PAMPs group hippocampus" />
             <figcaption>Spearman correlation matrix in PAMP-treated PS19 mice · hippocampus · tau, glial markers, and behavior</figcaption>
           </figure>
         </a>
@@ -1298,7 +1306,7 @@
         <span class="skill-chip">Bootstrapped CIs</span>
         <span class="skill-chip">ART-C contrasts</span>
       </div>
-      <p class="skill-secondary">GraphPad Prism; SPSS; GitHub Pages. Statistical tests: Mann-Whitney U, Brunner-Munzel, ART-ANOVA with ART-C contrasts, permutation tests, Spearman correlation; Assumption testing: normality (Shapiro-Wilk, Anderson-Darling, D'Agostino-Pearson), heteroscedasticity (Levene's, Brown-Forsythe); Effect sizes: Cliff's delta, probability index, partial eta-squared, omega-squared (bootstrapped CIs), Hodges-Lehmann (Wilcoxon CIs); Post-hoc: Holm-corrected contrasts; data visualization.</p>
+      <p class="skill-secondary">GraphPad Prism; SPSS. Statistical tests: Mann-Whitney U, Brunner-Munzel, ART-ANOVA with ART-C contrasts, permutation tests, Spearman correlation; Assumption testing: normality (Shapiro-Wilk, Anderson-Darling, D'Agostino-Pearson), heteroscedasticity (Levene's, Brown-Forsythe); Effect sizes: Cliff's delta, probability index, partial eta-squared, omega-squared (bootstrapped CIs), Hodges-Lehmann (Wilcoxon CIs); Post-hoc: Holm-corrected contrasts; data visualization.</p>
     </div>
 
   </div>
